@@ -1,0 +1,1085 @@
+/* Listener app */
+.listener-page {
+  position: relative;
+  isolation: isolate;
+  background: #114fda;
+  color: white;
+  overflow: hidden;
+}
+.listener-layout {
+  display: grid;
+  grid-template-columns: minmax(0, 40%) minmax(18.5rem, 21rem) 1fr;
+  align-items: center;
+  gap: 6%;
+  padding-block: calc(var(--mast) + 3.25rem) 4rem;
+  min-height: clamp(47rem, 56vw, 60rem);
+}
+.listener-photo {
+  position: absolute;
+  z-index: -1;
+  inset: 0 0 0 auto;
+  width: 39%;
+}
+.listener-photo .asset {
+  height: 100%;
+}
+.listener-photo img {
+  object-position: 56% 50%;
+}
+.listener-photo:after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background:
+    linear-gradient(90deg, #114fda, transparent 43%),
+    linear-gradient(0deg, #060f295c, transparent 40% 70%, #09173185);
+  pointer-events: none;
+}
+.listener-copy h1,
+.brand-message h1,
+.creator-intro h1,
+.contact-layout h1 {
+  margin: 1.4rem 0 1.875rem;
+}
+.listener-copy h1,
+.creator-intro h1 {
+  font-size: clamp(4.3rem, 7.5vw, 8.1rem);
+}
+.listener-copy h1 span {
+  color: #bce5ff;
+}
+.listener-copy .intro {
+  max-width: 21em;
+}
+.listener-copy .btn,
+.brand-message .btn,
+.creator-intro .btn,
+.air-team .btn {
+  margin-top: 2.25rem;
+}
+.listener-preview {
+  width: 100%;
+  min-width: 0;
+}
+.station-follow {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.5rem;
+  margin-bottom: 0.8rem;
+}
+.station-follow button {
+  min-height: 44px;
+  display: flex;
+  align-items: center;
+  gap: 0.35rem;
+  font-weight: 650;
+  letter-spacing: -0.02em;
+  font-size: 0.925rem;
+  border-bottom: 1px solid #ffffff75;
+}
+.app-dock {
+  display: flex;
+  background: #0c2154;
+  margin-top: 1.5rem;
+  color: #dfeaff;
+}
+.app-dock button {
+  flex: 1;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-direction: column;
+  gap: 0.35rem;
+  min-height: 4rem;
+  font-weight: 650;
+  font-size: 0.8rem;
+}
+.app-dock button[aria-pressed='true'] {
+  background: white;
+  color: #154ecf;
+}
+.app-dock button:hover:not([aria-pressed='true']) {
+  background: #0f327f;
+}
+.listener-next,
+.brand-end .wrap,
+.partner-title,
+.after-apply,
+.account-links {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 2rem;
+}
+.listener-next {
+  border-top: 1px solid var(--line);
+  padding-block: 4.5rem;
+}
+.listener-next h2.poster {
+  font-size: clamp(2.25rem, 4vw, 4rem);
+}
+
+/* Presenter workflow */
+.broadcast-page {
+  background: #090e18;
+  color: white;
+  padding: calc(var(--mast) + 4.25rem) 0 var(--section);
+}
+.broadcast-heading {
+  display: flex;
+  align-items: end;
+  justify-content: space-between;
+  gap: 3rem;
+  margin-bottom: 3.8rem;
+}
+.broadcast-heading h1 {
+  font-size: clamp(4rem, 6.9vw, 7.5rem);
+}
+.broadcast-heading h1 span {
+  color: #79b3ff;
+}
+.broadcast-heading p {
+  max-width: 24em;
+  color: #ccdaee;
+  font-size: clamp(1.1rem, 1.4vw, 1.35rem);
+  margin-bottom: 0.3rem;
+}
+.studio-workbench {
+  display: grid;
+  grid-template-columns: minmax(13.5rem, 23%) 1fr;
+  background: #10192b;
+  min-width: 0;
+  border: 1px solid #29374f;
+}
+.desk-menu {
+  padding: 1.75rem 0;
+}
+.desk-menu .eyeline {
+  color: #9eb9e6;
+  display: block;
+  margin: 0 1.7rem 1.5rem;
+}
+.desk-menu button {
+  display: flex;
+  align-items: center;
+  gap: 0.8rem;
+  color: #cbd6ec;
+  border-left: 3px solid transparent;
+  padding: 1rem 1.5rem;
+  min-height: 3.85rem;
+  text-align: left;
+  width: 100%;
+  font-size: 1.025rem;
+  font-weight: 600;
+  letter-spacing: -0.015em;
+}
+.desk-menu button[aria-pressed='true'] {
+  color: white;
+  background: #203c72;
+  border-color: #76beff;
+}
+.desk-menu button:hover {
+  background: #233e6d;
+}
+.desk-menu button span + span {
+  display: none;
+}
+.desk-main {
+  min-width: 0;
+}
+.desk-main .console {
+  border-radius: 0;
+  box-shadow: none;
+  border: 0;
+}
+.desk-main .queue-row {
+  min-height: 4.5rem;
+}
+.desk-main .show-info .wave {
+  width: 10rem;
+}
+.desk-main .studio-panel {
+  min-height: 19.5rem;
+  padding: 1.5rem 1.75rem;
+}
+.desk-prompt {
+  border-top: 1px solid #ffffff1f;
+  display: flex;
+  gap: 1.25rem;
+  align-items: center;
+  justify-content: space-between;
+  padding: 1.1rem 1.7rem;
+  background: #161f32;
+  color: #dbe6ff;
+}
+.desk-prompt button {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  min-height: 44px;
+  white-space: nowrap;
+  font-weight: 600;
+}
+.air-team {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  align-items: stretch;
+}
+.air-team > .asset {
+  min-height: 32rem;
+}
+.air-team > div:last-child {
+  padding: var(--section) var(--gutter);
+  align-self: center;
+}
+.air-team h2.poster {
+  font-size: clamp(3rem, 4.65vw, 5.5rem);
+}
+.air-team p {
+  margin-top: 1.5rem;
+  max-width: 32em;
+  color: #414c5e;
+  font-size: clamp(1rem, 1.3vw, 1.25rem);
+}
+
+/* Artist channel */
+.creator-page {
+  background: #ffac75;
+  overflow: hidden;
+}
+.creator-intro {
+  padding: calc(var(--mast) + 4.5rem) 0 5.5rem;
+  display: grid;
+  grid-template-columns: 44% 1fr;
+  align-items: center;
+  gap: 6%;
+}
+.creator-intro h1 {
+  line-height: 1.02;
+}
+.creator-intro h1 span {
+  color: #642215;
+}
+.creator-intro .intro {
+  max-width: 22em;
+}
+.artist-cover {
+  position: relative;
+  display: flex;
+  align-items: end;
+  justify-content: flex-start;
+  min-height: clamp(32rem, 41vw, 43rem);
+}
+.artist-cover .fan-vote {
+  position: absolute;
+  inset: 0;
+  background: none;
+}
+.artist-cover .record {
+  width: 98%;
+  right: -4%;
+  top: -2%;
+  box-shadow: 13px 22px 36px #5b150b4f;
+}
+.artist-cover > .asset:not(.encore-media) {
+  position: absolute;
+  inset: 0;
+}
+.encore-media {
+  width: min(25rem, 100%);
+  aspect-ratio: 1;
+  z-index: 1;
+}
+.mail-media {
+  width: 100%;
+  aspect-ratio: 1.25;
+}
+.mail-media picture img,
+.encore-media picture img {
+  object-fit: contain;
+}
+.encore {
+  background: #fffcf5;
+  color: var(--ink);
+  padding: 1.6rem 1.875rem;
+  width: min(25rem, 92%);
+  position: relative;
+  box-shadow: 0 12px 34px #32100026;
+  z-index: 1;
+}
+.encore > div:first-child {
+  min-height: 44px;
+}
+.encore h2 {
+  font: 750 1.75rem/1.15 var(--font-body);
+  letter-spacing: -0.04em;
+  margin: 0.5rem 0 1.4rem;
+}
+.encore .sample-options button {
+  min-height: 48px;
+  padding: 0.65rem 1rem;
+}
+.encore [role='status'] {
+  min-height: 1.65rem;
+  margin-top: 1rem;
+  font-size: 0.93rem;
+  color: var(--muted);
+}
+.community-wrap,
+.about-story,
+.install-notes {
+  display: grid;
+  align-items: center;
+  grid-template-columns: 1fr 1fr;
+  gap: 9%;
+}
+.community-wrap h2.poster {
+  font-size: clamp(3.25rem, 5.35vw, 5.3rem);
+}
+.community-wrap .intro {
+  margin: 1.75rem 0;
+  color: #324259;
+}
+.fan-mail {
+  background: #13254b;
+  color: white;
+  padding: clamp(1.625rem, 4vw, 4.5rem);
+}
+.fan-mail textarea,
+.fan-mail p {
+  margin: 1.75rem 0 1rem;
+  display: block;
+  width: 100%;
+  background: #fff;
+  color: var(--ink);
+  border: 0;
+  padding: 1.25rem;
+  resize: none;
+  min-height: 8rem;
+  overflow-wrap: anywhere;
+  font-size: 1.1rem;
+  line-height: 1.45;
+}
+.fan-mail strong {
+  display: block;
+  color: #a5fbda;
+}
+.fan-mail .text-link {
+  margin-top: 1rem;
+}
+.fan-mail button:disabled {
+  background: #3f557a;
+}
+
+/* Brand activation */
+.brand-page {
+  background: #046db9;
+  color: white;
+  position: relative;
+  isolation: isolate;
+  overflow: hidden;
+}
+.brand-story {
+  padding-block: calc(var(--mast) + clamp(4rem, 7vw, 7rem)) clamp(5rem, 8vw, 8rem);
+}
+.brand-message {
+  width: 55%;
+}
+.brand-message h1 {
+  font-size: clamp(4.5rem, 8.65vw, 9rem);
+}
+.brand-message h1 span {
+  color: #ffe168;
+}
+.brand-message .intro {
+  max-width: 24em;
+}
+.brand-person {
+  position: absolute;
+  inset: 0 0 0 auto;
+  width: 46%;
+  z-index: -1;
+}
+.brand-person .asset {
+  height: 100%;
+}
+.brand-person:after {
+  position: absolute;
+  inset: 0;
+  content: '';
+  background:
+    linear-gradient(90deg, #046db9, transparent 15%), linear-gradient(180deg, #035ba28c, transparent 28%);
+  pointer-events: none;
+}
+.brand-end {
+  background: #ffe378;
+}
+.brand-end .wrap {
+  padding-block: clamp(3.5rem, 5vw, 6rem);
+}
+.brand-end h2.poster {
+  font-size: clamp(2.5rem, 4.8vw, 5rem);
+}
+
+/* Walkthrough and partner application */
+.choose-side {
+  background: #164ed7;
+  color: white;
+}
+.choose-side .wrap {
+  display: grid;
+  grid-template-columns: 1fr 0.35fr 1fr;
+  align-items: center;
+  gap: 6%;
+}
+.choose-side a {
+  display: grid;
+  justify-items: start;
+  gap: 1rem;
+  padding: 5.5rem 0;
+}
+.choose-side .poster {
+  font-size: clamp(3rem, 5.5vw, 6rem);
+}
+.choose-side .wave {
+  color: #a1d6ff;
+}
+.choose-side a:last-child {
+  justify-items: end;
+}
+.choose-side a:hover .text-link {
+  text-underline-offset: 10px;
+}
+.partner-page {
+  background: #f3f1ec;
+  padding: calc(var(--mast) + 4.5rem) 0 0;
+}
+.partner-title {
+  margin-bottom: 4.5rem;
+}
+.partner-title h1 {
+  font-size: clamp(4rem, 7.4vw, 8rem);
+}
+.partner-title .intro {
+  max-width: 18em;
+}
+.partner-selector {
+  display: grid;
+  grid-template-columns: 0.9fr 1.1fr;
+  background: #fff;
+}
+.partner-roles {
+  display: flex;
+  flex-direction: column;
+  padding: 1.75rem clamp(2rem, 3.5vw, 4rem);
+}
+.partner-roles button {
+  flex: 1;
+  display: flex;
+  gap: 1rem;
+  text-align: left;
+  align-items: center;
+  justify-content: space-between;
+  padding: 1.25rem 0;
+  font-size: clamp(1.1rem, 1.65vw, 1.75rem);
+  font-weight: 650;
+  letter-spacing: -0.035em;
+  border-bottom: 1px solid var(--line);
+}
+.partner-roles button:last-child {
+  border: 0;
+}
+.partner-roles button:hover,
+.partner-roles [aria-pressed='true'] {
+  color: #174bcc;
+}
+.partner-roles button i {
+  display: grid;
+  place-items: center;
+  border: 1px solid #9aabcc;
+  width: 1.6rem;
+  height: 1.6rem;
+  flex: none;
+}
+.partner-roles [aria-pressed='true'] i {
+  background: #1a55dd;
+  color: white;
+  border-color: transparent;
+}
+.partner-notes {
+  background: #154fd8;
+  color: white;
+  padding: clamp(2rem, 4.5vw, 5rem);
+  animation: appear 0.24s var(--ease);
+}
+.partner-notes h2,
+.after-apply h2,
+.install-notes h2,
+.about-story h2,
+.account-links h2 {
+  font-size: clamp(2rem, 3vw, 3.25rem);
+}
+.partner-notes p,
+.after-apply p,
+.install-notes p,
+.about-story p {
+  font-size: clamp(1.05rem, 1.3vw, 1.3rem);
+  line-height: 1.55;
+  letter-spacing: -0.015em;
+  margin-top: 1rem;
+}
+.partner-notes .text-link {
+  margin-top: 1rem;
+}
+.application {
+  border-top: 1px solid #ffffff57;
+  margin-top: 2rem;
+  padding-top: 1rem;
+}
+.application .btn {
+  margin-top: 1.4rem;
+}
+.application p {
+  font-size: 1.025rem;
+}
+.after-apply,
+.account-links {
+  padding-block: 4.5rem;
+}
+.after-apply h2 {
+  font-size: 1.675rem;
+}
+.after-apply p {
+  max-width: 29em;
+  margin: 0;
+}
+
+/* About, downloads and support */
+.about-page {
+  background: #070e1a;
+  color: white;
+  position: relative;
+  isolation: isolate;
+}
+.about-page > .asset,
+.about-page > .signal-art {
+  position: absolute;
+  inset: 0;
+  z-index: -2;
+}
+.about-page:after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+  background:
+    linear-gradient(180deg, #040e22bb, transparent 50%),
+    linear-gradient(75deg, #060d23e8, transparent 80%);
+  pointer-events: none;
+}
+.about-page .wrap {
+  display: grid;
+  align-content: end;
+  padding-top: calc(var(--mast) + 7rem);
+  min-height: clamp(35rem, 48vw, 52rem);
+  padding-bottom: 5rem;
+}
+.about-page h1 {
+  margin-top: 1.5rem;
+  font-size: clamp(5rem, 9vw, 9.5rem);
+}
+.about-story,
+.install-notes {
+  align-items: start;
+  grid-template-columns: 0.8fr 1.2fr;
+}
+.about-story .wave {
+  color: var(--accent);
+  width: 10rem;
+  margin-bottom: 1.5rem;
+}
+.about-story > div + div p:first-child {
+  font-size: clamp(1.5rem, 2.25vw, 2.4rem);
+  letter-spacing: -0.04em;
+  font-weight: 550;
+  line-height: 1.3;
+  margin: 0;
+}
+.about-story .text-link {
+  margin-top: 1.5rem;
+}
+.contact-page {
+  background: #eaf1ff;
+}
+.contact-layout {
+  display: grid;
+  grid-template-columns: 0.95fr 1.05fr;
+  align-items: center;
+  gap: 9%;
+  padding-block: calc(var(--mast) + 5rem) 6rem;
+}
+.contact-layout h1 {
+  font-size: clamp(5rem, 8.5vw, 9rem);
+}
+.contact-list > a {
+  display: flex;
+  align-items: flex-start;
+  padding: 2rem 0;
+  gap: 1.25rem;
+  border-top: 1px solid #a7bcdd;
+}
+.contact-list > a svg {
+  color: #1652d9;
+  flex: none;
+}
+.contact-list > a span {
+  color: var(--muted);
+  font-size: 1rem;
+}
+.contact-list > a strong {
+  color: var(--ink);
+  display: block;
+  font-size: clamp(1.25rem, 1.95vw, 2.3rem);
+  letter-spacing: -0.04em;
+  overflow-wrap: anywhere;
+  line-height: 1.2;
+  margin-top: 0.675rem;
+}
+.contact-list > a:hover strong {
+  color: #1451d4;
+}
+.contact-list > div {
+  border-top: 1px solid #a7bcdd;
+  display: flex;
+  justify-content: space-between;
+  gap: 0.6rem;
+  flex-wrap: wrap;
+  padding: 1.5rem 0;
+  align-items: center;
+}
+.account-links {
+  border-top: 1px solid var(--line);
+}
+.account-links h2 {
+  margin-right: auto;
+}
+.install-notes h3 {
+  font-size: 1.5rem;
+  letter-spacing: -0.035em;
+}
+.install-notes p + h3,
+.install-notes .btn {
+  margin-top: 2rem;
+}
+.install-notes p a {
+  text-decoration: underline;
+  text-underline-offset: 4px;
+  color: #174bca;
+}
+.download.standalone .poster {
+  font-size: clamp(3.5rem, 6.85vw, 7.25rem);
+}
+@media (max-width: 1060px) {
+  .listener-layout {
+    grid-template-columns: 45% minmax(18.5rem, 20rem);
+    gap: 7%;
+  }
+  .listener-photo {
+    width: 46%;
+    opacity: 0.38;
+  }
+  .creator-intro {
+    gap: 3%;
+    grid-template-columns: 43% 1fr;
+  }
+  .artist-cover .record {
+    width: 115%;
+  }
+  .broadcast-heading .intro {
+    max-width: 20em;
+  }
+  .partner-title h1 {
+    font-size: 6.9vw;
+  }
+  .contact-layout,
+  .community-wrap {
+    gap: 5%;
+  }
+  .desk-main .row-meta {
+    display: block;
+  }
+  .desk-main .row-end,
+  .desk-main .row-meta + .studio-action {
+    margin-left: 0;
+  }
+}
+@media (max-width: 900px) {
+  .broadcast-heading {
+    gap: 1.75rem;
+  }
+  .broadcast-heading .intro {
+    font-size: 1.02rem;
+  }
+  .studio-workbench {
+    grid-template-columns: 1fr;
+  }
+  .desk-menu {
+    padding: 0;
+  }
+  .desk-menu .eyeline {
+    display: block;
+    margin: 1rem 1.25rem;
+  }
+  .desk-menu > div {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+  }
+  .desk-menu button {
+    justify-content: center;
+    font-size: 0.95rem;
+    min-height: 3.5rem;
+    padding: 0.5rem;
+    border: 0;
+    border-bottom: 3px solid transparent;
+  }
+  .desk-menu button[aria-pressed='true'] {
+    border-color: #6cb9ff;
+  }
+  .creator-intro h1 {
+    font-size: 7.5vw;
+  }
+  .artist-cover .record {
+    width: 120%;
+    right: -12%;
+  }
+  .brand-message h1 {
+    font-size: 8.4vw;
+  }
+  .after-apply,
+  .account-links {
+    align-items: flex-start;
+    flex-direction: column;
+    gap: 0.75rem;
+  }
+  .partner-title .intro {
+    max-width: 13em;
+    font-size: 1.1rem;
+  }
+  .contact-list > div {
+    display: block;
+  }
+  .application .btn {
+    font-size: 1rem;
+    padding-inline: 1rem;
+  }
+  .listener-next .poster {
+    max-width: 12em;
+  }
+}
+@media (max-width: 740px) {
+  .listener-layout,
+  .creator-intro,
+  .air-team,
+  .community-wrap,
+  .partner-selector,
+  .about-story,
+  .install-notes,
+  .contact-layout {
+    grid-template-columns: 1fr;
+    gap: 0;
+  }
+  .listener-layout {
+    padding: calc(var(--mast) + 3rem) 0 3.5rem;
+  }
+  .listener-photo {
+    height: 25rem;
+    width: 64%;
+    opacity: 0.92;
+  }
+  .listener-photo:after {
+    background:
+      linear-gradient(90deg, #114fda, transparent 52%),
+      linear-gradient(0deg, #114fda, transparent 47%, #030f4440);
+  }
+  .listener-photo img {
+    object-position: 56% top;
+  }
+  .listener-copy h1 {
+    max-width: 4em;
+    font-size: clamp(2.85rem, 12vw, 4.75rem);
+    margin: 1rem 0 1.5rem;
+    text-shadow: 0 1px 18px #112d7666;
+  }
+  .listener-copy .eyeline {
+    font-size: 0.7rem;
+  }
+  .listener-copy p.intro {
+    max-width: 20rem;
+    margin-top: 1.65rem;
+    text-shadow: 0 2px 12px #11368c;
+  }
+  .listener-copy .btn {
+    margin-top: 1.25rem;
+  }
+  .listener-preview {
+    margin: 2.25rem auto 0;
+    max-width: 26rem;
+  }
+  .station-follow {
+    margin-bottom: 0.4rem;
+  }
+  .listener-preview .phone {
+    border: 0;
+    border-radius: 0;
+    box-shadow: none;
+    padding-block: 1rem;
+    min-height: 26rem;
+  }
+  .listener-preview .phone-status,
+  .listener-preview .home-indicator {
+    display: none;
+  }
+  .app-dock {
+    margin-top: 0;
+  }
+  .listener-next,
+  .brand-end .wrap,
+  .partner-title,
+  .broadcast-heading {
+    display: block;
+  }
+  .listener-next .btn,
+  .brand-end .btn {
+    margin-top: 1.75rem;
+  }
+  .listener-next {
+    padding: 3rem 0;
+  }
+  .broadcast-page {
+    padding: calc(var(--mast) + 2.5rem) 0 3rem;
+  }
+  .broadcast-heading {
+    margin-bottom: 2rem;
+  }
+  .broadcast-heading h1 {
+    font-size: clamp(3.45rem, 12.4vw, 5rem);
+  }
+  .broadcast-heading .intro {
+    margin: 1.5rem 0 0;
+    max-width: 26em;
+  }
+  .desk-menu button {
+    flex-direction: column;
+    gap: 0.3rem;
+    font-size: 0.825rem;
+  }
+  .desk-menu button span:first-of-type {
+    display: none;
+  }
+  .desk-menu button span + span {
+    display: block;
+  }
+  .desk-main .studio-panel {
+    padding: 1rem 0.8rem;
+  }
+  .desk-main .queue-row {
+    min-height: 4rem;
+  }
+  .desk-main .row-meta {
+    display: none;
+  }
+  .desk-main .row-end,
+  .desk-main .row-meta + .studio-action {
+    margin-left: auto;
+  }
+  .desk-prompt {
+    flex-direction: column;
+    align-items: stretch;
+    padding: 1rem;
+    gap: 0.75rem;
+    font-size: 0.975rem;
+  }
+  .desk-prompt button {
+    align-self: start;
+  }
+  .air-team > .asset {
+    min-height: 0;
+    aspect-ratio: 4/3;
+  }
+  .air-team > div:last-child {
+    padding-block: 3rem;
+  }
+  .creator-intro {
+    padding: calc(var(--mast) + 2.5rem) 0 3rem;
+  }
+  .creator-intro h1 {
+    font-size: clamp(3.25rem, 13.5vw, 5.5rem);
+    margin: 1rem 0;
+  }
+  .creator-intro .btn {
+    margin-top: 1.45rem;
+  }
+  .artist-cover {
+    min-height: 0;
+    max-width: 28rem;
+    width: 100%;
+    padding-top: 8rem;
+    margin: 2.75rem auto 0;
+  }
+  .artist-cover .record {
+    right: -5%;
+    top: 0;
+    width: 90%;
+  }
+  .encore {
+    width: 100%;
+    padding: 1rem 1.25rem 1.5rem;
+  }
+  .encore h2 {
+    font-size: 1.55rem;
+  }
+  .encore > p {
+    min-height: 2.5rem;
+  }
+  .community-wrap {
+    gap: 2rem;
+  }
+  .community-wrap > div + div {
+    grid-row: 1;
+  }
+  .community-wrap .intro {
+    margin-bottom: 0.65rem;
+  }
+  .brand-story {
+    padding-top: calc(var(--mast) + 2.75rem);
+    padding-bottom: 0;
+  }
+  .brand-message {
+    width: 100%;
+  }
+  .brand-message h1 {
+    font-size: clamp(3.625rem, 15vw, 6.5rem);
+    margin: 1rem 0 1.35rem;
+  }
+  .brand-message .btn {
+    margin-top: 1.5rem;
+  }
+  .brand-person {
+    position: relative;
+    width: calc(100% + 2 * var(--gutter));
+    margin: 0 calc(-1 * var(--gutter));
+    height: clamp(18rem, 86vw, 24rem);
+  }
+  .brand-person img {
+    object-position: center 15%;
+  }
+  .brand-person:after {
+    background: linear-gradient(180deg, #046db9, transparent 12%);
+  }
+  .choose-side .wrap {
+    grid-template-columns: 1fr;
+    gap: 0;
+  }
+  .choose-side .wave {
+    display: none;
+  }
+  .choose-side a {
+    padding: 2.65rem 0;
+    gap: 0.75rem;
+  }
+  .choose-side a:last-child {
+    justify-items: start;
+    border-top: 1px solid #ffffff60;
+  }
+  .partner-page {
+    padding-top: calc(var(--mast) + 2.5rem);
+  }
+  .partner-title {
+    margin-bottom: 1.75rem;
+  }
+  .partner-title h1 {
+    font-size: clamp(3.4rem, 13vw, 5rem);
+  }
+  .partner-title em {
+    display: block;
+  }
+  .partner-title .intro {
+    margin-top: 1.35rem;
+    max-width: 24em;
+  }
+  .partner-selector {
+    margin-inline: calc(-1 * var(--gutter));
+  }
+  .partner-roles {
+    padding: 0.5rem var(--gutter);
+  }
+  .partner-roles button {
+    font-size: 1.05rem;
+    padding-block: 0.95rem;
+  }
+  .partner-notes {
+    padding: 2rem var(--gutter);
+  }
+  .partner-notes h2 {
+    font-size: 1.8rem;
+  }
+  .after-apply,
+  .account-links {
+    padding-block: 3rem;
+  }
+  .about-page .wrap {
+    min-height: 34rem;
+    padding-bottom: 2.5rem;
+  }
+  .about-page h1 {
+    font-size: clamp(3.95rem, 15vw, 6rem);
+  }
+  .about-page img {
+    object-position: 36% 55%;
+  }
+  .about-page:after {
+    background: linear-gradient(180deg, #030914b3, transparent 40%, #040814dc);
+  }
+  .about-story,
+  .install-notes {
+    gap: 2.25rem;
+  }
+  .contact-layout {
+    padding: calc(var(--mast) + 2.75rem) 0 2rem;
+    gap: 2.5rem;
+  }
+  .contact-layout h1 {
+    font-size: clamp(3.75rem, 15.5vw, 6.5rem);
+    margin: 1.1rem 0;
+  }
+  .contact-list > a {
+    gap: 1rem;
+    padding: 1.45rem 0;
+  }
+  .contact-list > a strong {
+    font-size: clamp(1rem, 4.8vw, 1.45rem);
+    margin-top: 0.375rem;
+  }
+  .download.standalone .poster {
+    font-size: clamp(3.25rem, 14vw, 5.5rem);
+  }
+  .download.standalone .poster em {
+    display: block;
+  }
+}
+@media (max-width: 375px) {
+  .desk-main .queue-row .avatar {
+    width: 30px;
+  }
+  .desk-main .studio-action {
+    white-space: normal;
+    min-width: 4rem;
+  }
+  .desk-main .studio-panel {
+    padding-inline: 0.5rem;
+  }
+  .listener-copy .intro {
+    font-size: 1rem;
+  }
+}
